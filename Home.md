@@ -1,3 +1,3 @@
 Welcome to the test-wiki wiki!
 
-[Page 2](page-2)
+[Page 2](Home/page-2)
